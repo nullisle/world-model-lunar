@@ -1,0 +1,1 @@
+# VAE architecture (Visual model)
